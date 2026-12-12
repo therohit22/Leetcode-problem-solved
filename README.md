@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/therohit22/Leetcode-problem-solved/tree/master/0136-single-number) |
 | [0204-count-primes](https://github.com/therohit22/Leetcode-problem-solved/tree/master/0204-count-primes) |
 | [0455-assign-cookies](https://github.com/therohit22/Leetcode-problem-solved/tree/master/0455-assign-cookies) |
+| [0485-max-consecutive-ones](https://github.com/therohit22/Leetcode-problem-solved/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/therohit22/Leetcode-problem-solved/tree/master/0503-next-greater-element-ii) |
 | [0630-course-schedule-iii](https://github.com/therohit22/Leetcode-problem-solved/tree/master/0630-course-schedule-iii) |
 | [0735-asteroid-collision](https://github.com/therohit22/Leetcode-problem-solved/tree/master/0735-asteroid-collision) |
